@@ -1,0 +1,59 @@
+/* Facebook Privacy Guard - Complete CSS */
+:root {
+  --fbpg-blur-profile: 10px;
+  --fbpg-blur-username: 8px;
+  --fbpg-blur-image: 12px;
+  --fbpg-blur-video: 10px;
+  --fbpg-transition-time: 0.1s;
+}
+
+/* Profile Picture Blur */
+.fbpg-profile-blur .fbpg-profile-blurred {
+  filter: blur(var(--fbpg-blur-profile)) !important;
+  transition: filter var(--fbpg-transition-time) ease-in-out !important;
+}
+
+.fbpg-profile-blur .fbpg-profile-blurred:hover {
+  filter: blur(0) !important;
+}
+
+/* Username and Group Name Blur */
+.fbpg-username-blur .fbpg-username-blurred {
+  filter: blur(var(--fbpg-blur-username)) !important;
+  transition: filter var(--fbpg-transition-time) ease-in-out !important;
+}
+
+.fbpg-username-blur .fbpg-username-blurred:hover {
+  filter: blur(0) !important;
+}
+
+/* Post Image Blur - Fixed */
+.fbpg-image-blur .fbpg-image-blurred {
+  filter: blur(var(--fbpg-blur-image)) !important;
+  transition: filter var(--fbpg-transition-time) ease-in-out !important;
+}
+
+.fbpg-image-blur .fbpg-image-blurred:hover {
+  filter: blur(0) !important;
+}
+
+/* Video Blur */
+.fbpg-video-blur .fbpg-video-blurred {
+  filter: blur(var(--fbpg-blur-video)) !important;
+  transition: filter var(--fbpg-transition-time) ease-in-out !important;
+}
+
+.fbpg-video-blur .fbpg-video-blurred:hover {
+  filter: blur(0) !important;
+}
+
+.fbpg-video-playing {
+  filter: blur(0) !important;
+}
+
+/* Debug Outlines - Uncomment to verify */
+/*
+.fbpg-profile-blurred { outline: 3px solid red !important; }
+.fbpg-username-blurred { outline: 3px solid green !important; }
+.fbpg-image-blurred { outline: 3px solid blue !important; }
+*/
